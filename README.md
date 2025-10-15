@@ -8,6 +8,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## Contact
 
-[Srp Aadityan](https://PrajithArjunanS.github.io/Portfoilo)
+[PrajithArjunanS](https://PrajithArjunanS.github.io/Portfoilo)
 
 Project Link: [https://github.com/PrajithArjunanS/Cafe-Billing-System](https://github.com/PrajithArjunanS/Cafe-Billing-System)
