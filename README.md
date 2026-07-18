@@ -1,6 +1,14 @@
-# Cafe-Billing-System
+<div align="center">
 
-Designed to handle customized invoicing and billing functions
+<img src="cafe.gif" width="180">
+
+# Cafe Billing System
+
+A desktop billing application built using **Java Swing** and **MySQL** for efficient invoice generation and order management.
+
+**Fast Billing • Customer Management • Invoice Generation**
+
+</div>
 
 ## License
 
